@@ -1,0 +1,8 @@
+package ejerciciosparalacasa12.usuarioduplicado.modulo;
+
+public class UsuarioDuplicadoException extends Exception {
+
+    public UsuarioDuplicadoException(String mensaje) {
+        super(mensaje);
+    }
+}
